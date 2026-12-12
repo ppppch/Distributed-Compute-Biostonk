@@ -1,11 +1,8 @@
-# BioStonk Clinical Compute
+**[Open the BioStonk web demo](https://biostonk.web.app/)**
 
-BioStonk is a local clinical-trial comparison workspace for CROs and
-pharmaceutical teams. A user can paste or upload a clinical-trial protocol,
-select a historical Trial2Vec anchor, compare one or two protocol candidates,
-and inspect measured cosine similarity with comparable historical trials.
-
-The browser workspace is served by FastAPI at `http://127.0.0.1:8001`.
+Explore the clinical trial comparison workspace and its Trial2Vec
+explainability gallery in your browser. Full comparisons use the FastAPI
+service and compute workers described in the local developer setup.
 
 For a real two-laptop pre-production test, follow
 [TWO_LAPTOP_PILOT.md](TWO_LAPTOP_PILOT.md).
